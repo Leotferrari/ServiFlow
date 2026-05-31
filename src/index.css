@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 40% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 220 40% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 40% 13%;
+    --primary: 220 60% 22%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 220 8% 95%;
+    --secondary-foreground: 220 40% 13%;
+    --muted: 220 14% 96%;
+    --muted-foreground: 220 10% 46%;
+    --accent: 220 60% 22%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 220 60% 22%;
+    --radius: 0.75rem;
+
+    --navy: 220 60% 22%;
+    --navy-light: 220 45% 35%;
+    --graphite: 220 10% 40%;
+    --graphite-light: 220 8% 62%;
+    --surface: 220 20% 98%;
+    --surface-hover: 220 14% 96%;
+  }
+
+  .dark {
+    --background: 220 40% 6%;
+    --foreground: 0 0% 95%;
+    --card: 220 30% 10%;
+    --card-foreground: 0 0% 95%;
+    --popover: 220 30% 10%;
+    --popover-foreground: 0 0% 95%;
+    --primary: 220 50% 55%;
+    --primary-foreground: 0 0% 98%;
+    --secondary: 220 20% 18%;
+    --secondary-foreground: 0 0% 95%;
+    --muted: 220 20% 18%;
+    --muted-foreground: 220 10% 60%;
+    --accent: 220 20% 18%;
+    --accent-foreground: 0 0% 95%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 220 20% 18%;
+    --input: 220 20% 18%;
+    --ring: 220 50% 55%;
+
+    --navy: 220 50% 55%;
+    --navy-light: 220 40% 65%;
+    --graphite: 220 10% 60%;
+    --graphite-light: 220 8% 75%;
+    --surface: 220 30% 10%;
+    --surface-hover: 220 20% 14%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+}
